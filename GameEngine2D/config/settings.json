@@ -1,0 +1,171 @@
+{
+  "projects": {
+    "29BA4117-74A2-4890-2EC6-0D105A9B2730": {
+      "config-debug": {
+        "additionalDependencies": [
+          "SDL3.lib"
+        ],
+        "additionalIncludeDirectories": [
+          "../../lib/SDL3-3.4.0/include"
+        ],
+        "additionalLibraryDirectories": [
+          "../../lib/SDL3-3.4.0/lib/x64"
+        ],
+        "preprocessorDefinitions": []
+      },
+      "config-release": {
+        "additionalDependencies": [
+          "SDL3.lib"
+        ],
+        "additionalIncludeDirectories": [
+          "../../lib/SDL3-3.4.0/include"
+        ],
+        "additionalLibraryDirectories": [
+          "../../lib/SDL3-3.4.0/lib/x64"
+        ],
+        "preprocessorDefinitions": []
+      },
+        "dependencies": [
+            "4871734E-15CB-150B-3358-53B9526A01C5",
+            "4932207A-2AED-3EE2-7C88-5CB61FBD5F20",
+            "49AB31F5-40DB-54C9-4F4F-143F6196380B",
+            "4987641C-4141-4AD0-141A-6B855BD935D3"
+        ],
+      "dependents": [],
+      "name": "Game",
+      "property-lib": false,
+      "property-pch": false,
+      "property-vcpkg": false,
+      "property-window": false
+    },
+    "4871734E-15CB-150B-3358-53B9526A01C5": {
+      "config-debug": {
+        "additionalDependencies": [
+          "SDL3.lib"
+        ],
+        "additionalIncludeDirectories": [
+          "../../lib/SDL3-3.4.0/include"
+        ],
+        "additionalLibraryDirectories": [
+          "../../lib/SDL3-3.4.0/lib/x64"
+        ],
+        "preprocessorDefinitions": []
+      },
+      "config-release": {
+        "additionalDependencies": [
+          "SDL3.lib"
+        ],
+        "additionalIncludeDirectories": [
+          "../../lib/SDL3-3.4.0/include"
+        ],
+        "additionalLibraryDirectories": [
+          "../../lib/SDL3-3.4.0/lib/x64"
+        ],
+        "preprocessorDefinitions": []
+      },
+      "dependencies": [
+        "4932207A-2AED-3EE2-7C88-5CB61FBD5F20",
+        "49AB31F5-40DB-54C9-4F4F-143F6196380B",
+        "4987641C-4141-4AD0-141A-6B855BD935D3"
+      ],
+      "dependents": [],
+      "name": "GameEngine",
+      "property-lib": true,
+      "property-pch": false,
+      "property-vcpkg": false,
+      "property-window": false
+    },
+    "4932207A-2AED-3EE2-7C88-5CB61FBD5F20": {
+      "config-debug": {
+        "additionalDependencies": [
+          "SDL3.lib",
+          "SDL3_image.lib"
+        ],
+        "additionalIncludeDirectories": [
+          "../../lib/SDL3-3.4.0/include",
+          "../../lib/SDL3_image-3.2.6/include"
+        ],
+        "additionalLibraryDirectories": [
+          "../../lib/SDL3-3.4.0/lib/x64",
+          "../../lib/SDL3_image-3.2.6/lib/x64"
+        ],
+        "preprocessorDefinitions": []
+      },
+      "config-release": {
+        "additionalDependencies": [
+          "SDL3.lib",
+          "SDL3_image.lib"
+        ],
+        "additionalIncludeDirectories": [
+          "../../lib/SDL3-3.4.0/include",
+          "../../lib/SDL3_image-3.2.6/include"
+        ],
+        "additionalLibraryDirectories": [
+          "../../lib/SDL3-3.4.0/lib/x64",
+          "../../lib/SDL3_image-3.2.6/lib/x64"
+        ],
+        "preprocessorDefinitions": []
+      },
+      "dependencies": [ "49AB31F5-40DB-54C9-4F4F-143F6196380B" ],
+      "dependents": [],
+      "name": "lib_SDL",
+      "property-lib": true,
+      "property-pch": false,
+      "property-vcpkg": false,
+      "property-window": false
+    },
+    "4987641C-4141-4AD0-141A-6B855BD935D3": {
+      "config-debug": {
+        "additionalDependencies": [],
+        "additionalIncludeDirectories": [],
+        "additionalLibraryDirectories": [],
+        "preprocessorDefinitions": []
+      },
+      "config-release": {
+        "additionalDependencies": [],
+        "additionalIncludeDirectories": [],
+        "additionalLibraryDirectories": [],
+        "preprocessorDefinitions": []
+      },
+      "dependencies": [ "49AB31F5-40DB-54C9-4F4F-143F6196380B" ],
+      "dependents": [],
+      "name": "lib_gen",
+      "property-lib": true,
+      "property-pch": false,
+      "property-vcpkg": false,
+      "property-window": false
+    },
+    "49AB31F5-40DB-54C9-4F4F-143F6196380B": {
+      "config-debug": {
+        "additionalDependencies": [],
+        "additionalIncludeDirectories": [],
+        "additionalLibraryDirectories": [],
+        "preprocessorDefinitions": []
+      },
+      "config-release": {
+        "additionalDependencies": [],
+        "additionalIncludeDirectories": [],
+        "additionalLibraryDirectories": [],
+        "preprocessorDefinitions": []
+      },
+      "dependencies": [  ],
+      "dependents": [],
+      "name": "lib_data",
+      "property-lib": true,
+      "property-pch": false,
+      "property-vcpkg": false,
+      "property-window": false
+    }
+  },
+  "projects_name_to_guid": {
+    "Game": "29BA4117-74A2-4890-2EC6-0D105A9B2730",
+    "GameEngine": "4871734E-15CB-150B-3358-53B9526A01C5",
+    "lib_SDL": "4932207A-2AED-3EE2-7C88-5CB61FBD5F20",
+    "lib_data": "49AB31F5-40DB-54C9-4F4F-143F6196380B",
+    "lib_gen": "4987641C-4141-4AD0-141A-6B855BD935D3"
+  },
+  "solution_guid": "47722866-52CD-7140-6C9F-274C1E177DAD",
+  "solution_name": "Game",
+  "startup_project": "Game",
+  "version": "2.0"
+}
